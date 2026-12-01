@@ -1,6 +1,8 @@
 # Rabee AbuMaraq
 
-I study computer science and physics at Gettysburg College and work on systems optimization at Amazon. My projects range from an iOS app for campus life to tools for exploring mathematical and everyday problems.
+I study computer science and physics at Gettysburg College and work on systems optimization at Amazon.
+
+I also led a nine-month coding program for 450 students at Code.X, where I owned the schedule and worked across a nine-hour time difference. [Read the program case study](https://rabee.me/work/code-x/).
 
 - [Campus](https://github.com/RabeeAbuMaraq/GettysburgCampus) — I founded and launched the app, owned its release, and built the systems that keep dining and events current. [Case study](https://rabee.me/work/campus/)
 - [Mandelbrot Explorer](https://github.com/RabeeAbuMaraq/Mandelbrot) — A browser-based fractal viewer with a WebGL renderer and a worker-based CPU renderer.
